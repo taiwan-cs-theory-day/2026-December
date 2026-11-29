@@ -2,7 +2,7 @@ day,date,time,type,title,speaker,chairman
 ,,,,Invited Talk Session I,"Hao-Tsung Yang (Department of CSIE, National Central University)"
 1,12/7,14:00 – 15:00,plenary,Scheduling Unwanted Tasks with Locality by Routing,Alison Hsiang-Hsuan Liu [Dec 7] (Utrecht University)
 1,12/7,15:00 – 15:30,break,Coffee Break,
-,,,,Graduate Student Session,
+,,,,Graduate Student Session,"Han-Ping Tseng (Institute of Information Management, NYCU)"
 1,12/7,15:30 – 16:10,plenary,On the FirstFit Algorithm for Online Unit-Interval Coloring,B.H.A.F. Bob Krekelberg (Utrecht University)
 1,12/7,16:10 – 16:30,plenary,TBA,Yi-Hsun Chiu (NYCU)
 1,12/7,16:30 – 16:50,plenary,TBA,Chun-Chi Chien (NYCU)
@@ -36,10 +36,11 @@ day,date,time,type,title,speaker,chairman
 4,12/10,10:20 – 11:10,plenary,TBA,Yu-Fang Chen (Academia Sinica)
 4,12/10,11:10 – 12:00,plenary,Beyond Gomory–Hu: Maximum Information about All-Pairs Minimum Cuts in $O(n)$ Space,Koustav Bhanja (Weizmann Institute of Science)
 4,12/10,12:00 – 13:30,break,Lunch,
-,,,, Invited Talk Session VIII,
+,,,, Invited Talk Session VIII,"Yu-Han Chen (Department of CSIE, National Cheng-Kung University)"
 4,12/10,13:30 – 14:20,plenary,When Exact Algorithms Are Elusive: What Should We Relax?,Peter Rossmanith (RWTH Aachen University)
 4,12/10,14:20 – 15:10,plenary,Diameter Computation Between Theory and Practice,Marcus Wilhelm (Karlsruhe Institute of Technology)
 4,12/10,15:10 – 15:30,break,Coffee Break,
-,,,, Invited Talk Session IX,
+,,,, Invited Talk Session IX,"Yi-Hsun Chiu (Institute of Computer Science and Engineering, NYCU)"
 4,12/10,15:30 – 16:20,plenary,The Power of Cycles in Online Firefighting,Alison Hsiang-Hsuan Liu [Dec 10] (Utrecht University)
+,,,, Invited Talk Session IX,"Chun-Chi Chien (Institute of Data Science and Engineering, NYCU)"
 4,12/10,16:20 – 17:10,plenary,TBA,Colin Cleveland (King’s College)
