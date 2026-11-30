@@ -131,7 +131,10 @@ This is joint work with Max Hugen and Bob Krekelberg, published at MFCS 2026.",
 ##
 ## E'unjin Oh
 ##
-Eunjin Oh,plenaryLZ,images/speakers/Eunjin.jpg,POSTECH,Associate Professor,,,"Algorithms and Data Structures, Computational Geometry",,
+Eunjin Oh,plenaryLZ,images/speakers/Eunjin.jpg,POSTECH,Associate Professor,,,"Algorithms and Data Structures, Computational Geometry","Constant-Round Massively Parallel Algorithms for Approximate MSTs in Metric Spaces","In the massively parallel computation (MPC) model, a large input is distributed across many machines, which perform local computations and communicate in synchronized rounds. A central goal is to minimize the number of rounds needed to solve a problem. Many graph problems are conjectured to require $\Omega(\log n)$ rounds, based on the one-versus-two cycles conjecture. In metric spaces, however, the additional structure of the input has made it possible to solve some of these problems in constant rounds. This raises a natural question: can we also exploit metric structure to approximate a minimum spanning tree (MST) in constant rounds? In this talk, I will present a unified framework that answers this question, both when all pairwise distances are given and when high-dimensional Euclidean points are given by coordinates. This is joint work with Hyeonjun Shin.
+
+Short bio
+Eunjin Oh is an associate professor in the Department of Computer Science and Engineering at POSTECH, where she received her Ph.D. in 2018. She will join Seoul National University in March 2027 as an associate professor. Before joining the faculty at POSTECH, she was a postdoctoral fellow at the Max Planck Institute for Informatics. Her research spans computational geometry and graph algorithms, with an emphasis on geometric optimization, proximity problems, and parallel algorithms."
 
 
 ##
