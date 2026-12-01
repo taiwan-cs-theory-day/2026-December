@@ -21,9 +21,11 @@ day,date,time,type,title,speaker,chairman
 2,12/8,15:30 – 16:20,plenary,Weakly Supervised Learning: A Contamination Perspective,Chao-Kai Chiang (National Yang-Ming Chiao-Tung University)
 2,12/8,16:20 – 17:10,plenary,TBA,Yi-Shan Wu (Academia Sinica)
 ,,,,Keynote Lecture II (次軒廳),"Yi-Hsuan Lin (Department of Applied Mathematics, NYCU)"
-3,12/9,10:10 – 11:10,keynote,k-Clustering via Iterative Randomized Rounding,Jarosław (Jarek) Byrka (University of Wrocław)
+3,12/9,9:00 – 10:00,keynote,k-Clustering via Iterative Randomized Rounding,Jarosław (Jarek) Byrka (University of Wrocław)
+3,12/9,10:00 – 10:20,break,Coffee Break,
 ,,,, Invited Talk Session IV (次軒廳),
-3,12/9,11:10 – 12:00,plenary,TBA,Eunjin Oh (POSTECH)
+3,12/9,10:20 – 11:10,plenary,Complexity-Theoretic Universal Inductive Inference,Shuichi Hirahara (National Institute of Informatics)
+3,12/9,11:10 – 12:00,plenary,Constant-Round Massively Parallel Algorithms for Approximate MSTs in Metric Spaces,Eunjin Oh (POSTECH)
 3,12/9,12:00 – 13:30,break,Lunch,
 ,,,, Invited Talk Session V (次軒廳),"Shih-Yu Tsai (Department of Information Management and Finance, NYCU)"
 3,12/9,13:30 – 14:20,plenary,Space-efficient Streaming Algorithms for Two-Dimensional Congruence Testing,Ben Tsun-Ming Cheung (National Tsing-Hua University)
