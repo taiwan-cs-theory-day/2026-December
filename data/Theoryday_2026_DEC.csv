@@ -218,7 +218,9 @@ Chun-Chi Chien,light,images/speakers/placeholder.svg,National Yang-Ming Chiao-Tu
 ##
 ## Y'i-Hsun Chiu
 ##
-Yi-Hsun Chiu,light,images/speakers/placeholder.svg,National Yang-Ming Chiao-Tung University,MS Student,,,"",
+Yi-Hsun Chiu,light,images/speakers/placeholder.svg,National Yang-Ming Chiao-Tung University,MS Student,,,"","Minimum Sum of Radii on Trees and Bounded-Treewidth Graphs","Clustering asks us to group the vertices of a graph around a few centers. Classic objectives such as $k$-center and $k$-median minimize the largest radius or the total distance to the centers. The Minimum Sum of Radii (MSR) problem instead asks: given an edge-weighted graph and an integer $p$, choose at most $p$ centers, each with a radius, so that every vertex lies within some ball, and minimize the sum of the radii. MSR is NP-hard on general graphs, but on trees it can be solved exactly by dynamic programming.
+
+In this talk, I will introduce the problem and give the main intuition behind a dynamic program on trees, and briefly discuss extensions to graphs that are close to trees.",
 
 
 ##
