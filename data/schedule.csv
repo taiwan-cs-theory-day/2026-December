@@ -36,7 +36,7 @@ day,date,time,type,title,speaker,chairman
 3,12/9,15:30 – 16:20,plenary,A Constructive FPT Algorithm for Integer Cone Optimization with Convex Costs,Felix Ohnesorge (Kiel University)
 3,12/9,16:20 – 17:10,plenary,The maximum size of binary three-distance codes,Wei-Hsuan Yu (National Central University)
 ,,,, Invited Talk Session VII (EDB27),"Ching-Yi Lai (Institute of Communication Engineering, NYCU)"
-4,12/10,10:20 – 11:10,plenary,TBA,Yu-Fang Chen (Academia Sinica)
+4,12/10,10:20 – 11:10,plenary,Formal Methods for Quantum Computing: From Program Verification to Error Correction,Yu-Fang Chen (Academia Sinica)
 4,12/10,11:10 – 12:00,plenary,Beyond Gomory–Hu: Maximum Information about All-Pairs Minimum Cuts in $O(n)$ Space,Koustav Bhanja (Weizmann Institute of Science)
 4,12/10,12:00 – 13:30,break,Lunch,
 ,,,, Invited Talk Session VIII (EDB27),"Yu-Han Chen (Department of CSIE, National Cheng-Kung University)"
@@ -46,4 +46,4 @@ day,date,time,type,title,speaker,chairman
 ,,,, Invited Talk Session IX (EDB27),"Yi-Hsun Chiu (Institute of Computer Science and Engineering, NYCU)"
 4,12/10,15:30 – 16:20,plenary,The Power of Cycles in Online Firefighting,Alison Hsiang-Hsuan Liu [Dec 10] (Utrecht University)
 ,,,, Invited Talk Session IX (EDB27),"Chun-Chi Chien (Institute of Data Science and Engineering, NYCU)"
-4,12/10,16:20 – 17:10,plenary,TBA,Colin Cleveland (King’s College)
+4,12/10,16:20 – 17:10,plenary,Complexity and Behaviour in Strategic Models of Elections,Colin Cleveland (King’s College)

@@ -58,7 +58,7 @@ Li-Hsuan Chen,plenaryAK,images/speakers/LiHsuan.jpg,National Chung-Cheng Univers
 ##
 ## Y'u-Fang Chen
 ##
-Yu-Fang Chen,plenaryAK,images/speakers/Yu-Fang.jpg,Academia Sinica,Research Fellow (Professor),,,"Formal Verification, Quantum Programming, Automata Theory",,,
+Yu-Fang Chen,plenaryAK,images/speakers/Yu-Fang.jpg,Academia Sinica,Research Fellow (Professor),,,"Formal Verification, Quantum Programming, Automata Theory","Formal Methods for Quantum Computing: From Program Verification to Error Correction","How can we check that a quantum program behaves as intended? In this talk, I will introduce AutoQ, a tool that verifies quantum programs over sets of input states, and give examples from our other work on quantum program and circuit verification. I will then turn to quantum error correction, where formal methods can help compute the exact distance of quantum LDPC codes or ensure the correctness of other distance computing implementations.",
 
 
 ##
