@@ -6,7 +6,11 @@
   ],
   "eventInformation": [
     { "label": "Date", "value": "December 7-10, 2026" },
-    { "label": "Location", "value": "Engineering Building III & IV, Hsinchu Chiaotung Campus, NYCU" }
+    { "label": "Locations", "value": "Please note that there are two different locations for the event: Engineering Building IV and Science Building III." },
+    { "label": "12/7", "value": "ZyXEL Auditorium EDB13, Engineering Building IV" },
+    { "label": "12/8", "value": "ZyXEL Auditorium EDB13 (Morning) and EDB27 (Afternoon), Engineering Building IV " },
+    { "label": "12/9", "value": "International Conference Hall (B1), Science Building III" },
+    { "label": "12/10", "value": "EDB27, Engineering Building IV" }
   ],
   "speakerCategories": [
     { "key": "diskeynote", "label": "Distinguished Keynote" },

@@ -1,49 +1,49 @@
 day,date,time,type,title,speaker,chairman
-,,,,Invited Talk Session I (工程四館 合勤講堂),"Hao-Tsung Yang (Department of CSIE, National Central University)"
+,,,,"Invited Talk Session I (ZyXEL Auditorium)","Hao-Tsung Yang (Department of CSIE, National Central University)"
 1,12/7,14:00 – 15:00,plenary,Scheduling Unwanted Tasks with Locality by Routing,Alison Hsiang-Hsuan Liu [Dec 7] (Utrecht University)
 1,12/7,15:00 – 15:30,break,Coffee Break,
-,,,,Graduate Student Session (工程四館 合勤講堂),"Han-Ping Tseng (Institute of Information Management, NYCU)"
+,,,,"Graduate Student Session (ZyXEL Auditorium)","Han-Ping Tseng (Institute of Information Management, NYCU)"
 1,12/7,15:30 – 16:10,plenary,On the FirstFit Algorithm for Online Unit-Interval Coloring,B.H.A.F. Bob Krekelberg (Utrecht University)
 1,12/7,16:10 – 16:30,plenary,TBA,"Yi-Hsun Chiu (Institute of Computer Science and Engineering, NYCU)"
 1,12/7,16:30 – 16:50,plenary,TBA,"Chun-Chi Chien (Institute of Data Science and Engineering, NYCU)"
 1,12/7,16:50 – 17:10,plenary,TBA,"Jin-Yu Lin (Institute of Data Science and Engineering, NYCU)"
 2,12/8,10:00 – 10:10,break,Opening,
-,,,, Distinguished Keynote Lecture (工程四館 合勤講堂),"Mong-Jen Kao (Department of Computer Science, NYCU)"
+,,,,"Distinguished Keynote Lecture (ZyXEL Auditorium)","Mong-Jen Kao (Department of Computer Science, NYCU)"
 2,12/8,10:10 – 11:10,keynote,Compact oracles for reachability and approximate distances in planar digraphs,Mikkel Thorup (University of Copenhagen)
-,,,, Keynote Lecture I (工程四館 合勤講堂),
+,,,, Keynote Lecture I (ZyXEL Auditorium),
 2,12/8,11:10 – 12:10,keynote,Self-Stabilizing Leader Election in Population Protocols,Ho-Lin Chen (National Taiwan University)
 2,12/8,12:10 – 13:30,break,Lunch,
-,,,, Invited Talk Session II (工程四館 EDB27),"Po-An Chen (Institute of Information Management, NYCU)"
+,,,, Invited Talk Session II (EDB27),"Po-An Chen (Institute of Information Management, NYCU)"
 2,12/8,13:30 – 14:20,plenary,Change of Measure in Online Linear Optimization,Julian Zimmert (Google Research)
 2,12/8,14:20 – 15:10,plenary,TBA,Chen-Yu Wei (University of Virginia)
 2,12/8,15:10 – 15:30,break,Coffee Break,
-,,,, Invited Talk Session III (工程四館 EDB27),"Lo Pang-Yun Ting (Department of Computer Science, NYCU)"
+,,,, Invited Talk Session III (EDB27),"Lo Pang-Yun Ting (Department of Computer Science, NYCU)"
 2,12/8,15:30 – 16:20,plenary,Weakly Supervised Learning: A Contamination Perspective,Chao-Kai Chiang (National Yang-Ming Chiao-Tung University)
 2,12/8,16:20 – 17:10,plenary,TBA,Yi-Shan Wu (Academia Sinica)
-,,,,Keynote Lecture II (次軒廳),"Yi-Hsuan Lin (Department of Applied Mathematics, NYCU)"
+,,,,Keynote Lecture II (International Conference Hall),"Yi-Hsuan Lin (Department of Applied Mathematics, NYCU)"
 3,12/9,9:00 – 10:00,keynote,k-Clustering via Iterative Randomized Rounding,Jarosław (Jarek) Byrka (University of Wrocław)
 3,12/9,10:00 – 10:20,break,Coffee Break,
-,,,, Invited Talk Session IV (次軒廳),"Shi-Chun Tsai (Department of Computer Science, NYCU)"
+,,,, Invited Talk Session IV (International Conference Hall),"Shi-Chun Tsai (Department of Computer Science, NYCU)"
 3,12/9,10:20 – 11:10,plenary,Complexity-Theoretic Universal Inductive Inference,Shuichi Hirahara (National Institute of Informatics)
-,,,, Invited Talk Session IV (次軒廳),"Chih-Hung Liu (Department of Electrical Engineering, National Taiwan University)"
+,,,, Invited Talk Session IV (International Conference Hall),"Chih-Hung Liu (Department of Electrical Engineering, National Taiwan University)"
 3,12/9,11:10 – 12:00,plenary,Constant-Round Massively Parallel Algorithms for Approximate MSTs in Metric Spaces,Eunjin Oh (POSTECH)
 3,12/9,12:00 – 13:30,break,Lunch,
-,,,, Invited Talk Session V (次軒廳),"Shih-Yu Tsai (Department of Information Management and Finance, NYCU)"
+,,,, Invited Talk Session V (International Conference Hall),"Shih-Yu Tsai (Department of Information Management and Finance, NYCU)"
 3,12/9,13:30 – 14:20,plenary,Space-efficient Streaming Algorithms for Two-Dimensional Congruence Testing,Ben Tsun-Ming Cheung (National Tsing-Hua University)
 3,12/9,14:20 – 15:10,plenary,TBA,Li-Hsuan Chen (National Chung-Cheng University)
 3,12/9,15:10 – 15:30,break,Coffee Break,
-,,,, Invited Talk Session VI (次軒廳),"Chuang-Chieh Lin (Department of Computer Science and Engineering, Natinoal Ocean University)"
+,,,, Invited Talk Session VI (International Conference Hall),"Chuang-Chieh Lin (Department of Computer Science and Engineering, Natinoal Ocean University)"
 3,12/9,15:30 – 16:20,plenary,A Constructive FPT Algorithm for Integer Cone Optimization with Convex Costs,Felix Ohnesorge (Kiel University)
 3,12/9,16:20 – 17:10,plenary,The maximum size of binary three-distance codes,Wei-Hsuan Yu (National Central University)
-,,,, Invited Talk Session VII (工程四館 合勤講堂),"Ching-Yi Lai (Institute of Communication Engineering, NYCU)"
+,,,, Invited Talk Session VII (ZyXEL Auditorium),"Ching-Yi Lai (Institute of Communication Engineering, NYCU)"
 4,12/10,10:20 – 11:10,plenary,TBA,Yu-Fang Chen (Academia Sinica)
 4,12/10,11:10 – 12:00,plenary,Beyond Gomory–Hu: Maximum Information about All-Pairs Minimum Cuts in $O(n)$ Space,Koustav Bhanja (Weizmann Institute of Science)
 4,12/10,12:00 – 13:30,break,Lunch,
-,,,, Invited Talk Session VIII (工程四館 EDB27),"Yu-Han Chen (Department of CSIE, National Cheng-Kung University)"
+,,,, Invited Talk Session VIII (EDB27),"Yu-Han Chen (Department of CSIE, National Cheng-Kung University)"
 4,12/10,13:30 – 14:20,plenary,When Exact Algorithms Are Elusive: What Should We Relax?,Peter Rossmanith (RWTH Aachen University)
 4,12/10,14:20 – 15:10,plenary,Diameter Computation Between Theory and Practice,Marcus Wilhelm (Karlsruhe Institute of Technology)
 4,12/10,15:10 – 15:30,break,Coffee Break,
-,,,, Invited Talk Session IX (工程四館 EDB27),"Yi-Hsun Chiu (Institute of Computer Science and Engineering, NYCU)"
+,,,, Invited Talk Session IX (EDB27),"Yi-Hsun Chiu (Institute of Computer Science and Engineering, NYCU)"
 4,12/10,15:30 – 16:20,plenary,The Power of Cycles in Online Firefighting,Alison Hsiang-Hsuan Liu [Dec 10] (Utrecht University)
-,,,, Invited Talk Session IX (工程四館 EDB27),"Chun-Chi Chien (Institute of Data Science and Engineering, NYCU)"
+,,,, Invited Talk Session IX (EDB27),"Chun-Chi Chien (Institute of Data Science and Engineering, NYCU)"
 4,12/10,16:20 – 17:10,plenary,TBA,Colin Cleveland (King’s College)

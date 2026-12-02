@@ -1138,6 +1138,35 @@ footer {
 }
 
 /* Day tabs and per-day view */
+.day-location-summary {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  background: #f9fbfe;
+}
+
+.day-location-summary-title {
+  margin: 0 0 8px;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.day-location-summary-list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.day-location-summary-list li {
+  margin: 4px 0;
+}
+
+.day-location-label {
+  font-weight: 600;
+  margin-right: 8px;
+}
+
 .day-tabs { display:flex; gap:12px; margin-bottom: 18px; }
 .day-tab {
   padding: 8px 14px;
