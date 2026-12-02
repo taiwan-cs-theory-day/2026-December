@@ -226,6 +226,8 @@ In this talk, I will introduce the problem and give the main intuition behind a 
 ##
 ## J'in-Yu Lin
 ##
-Jin-Yu Lin,light,images/speakers/placeholder.svg,National Yang-Ming Chiao-Tung University,MS Student,,,"",
+Jin-Yu Lin,light,images/speakers/placeholder.svg,National Yang-Ming Chiao-Tung University,MS Student,,,"","Joint Model Placement, Migration, and Inference Scheduling in LEO Satellite Networks","Low Earth orbit (LEO) satellites can provide connectivity to IoT devices in areas without terrestrial networks. When these devices generate data for AI inference, sending all raw data to a ground data center can increase completion time and consume satellite-network bandwidth. Performing inference on satellites offers an alternative, but it raises several coupled questions: where should AI models be placed, when should they be migrated, and where should each request be processed?
+
+In this talk, I will introduce these challenges, outline our approach to scheduling inference requests in a dynamic satellite network, and present preliminary simulation results.",
 
 
