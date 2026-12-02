@@ -1187,25 +1187,28 @@ footer {
 .schedule-day .talk.open .abstract { display: block; }
 
 .schedule-day .talk.separator-row {
-  border-radius: 8px;
-  margin: 6px 0;
-  border-bottom: 1px solid transparent;
+  background: transparent;
 }
 
-.schedule-day .talk.separator-keynote {
-  background: #e9f2ff;
-}
-
-.schedule-day .talk.separator-invited {
+.schedule-day .talk.plenary,
+.schedule-day .talk.panel {
   background: #edf8f2;
 }
 
-.schedule-day .talk.separator-coffee {
-  background: #fff4e5;
+.schedule-day .talk.keynote {
+  background: #fff7e1;
 }
 
-.schedule-day .talk.separator-lunch {
-  background: #fff7e1;
+.schedule-day .talk.distinguished-keynote-talk {
+  background: #fff1e6;
+}
+
+.schedule-day .talk.break {
+  background: #f1f3f5;
+}
+
+.schedule-day .talk.student-talk {
+  background: #eaf7fb;
 }
 
 @media (max-width: 640px) {

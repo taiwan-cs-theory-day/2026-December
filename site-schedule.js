@@ -162,6 +162,8 @@ function renderScheduleDay(day) {
   heading.textContent = items[0]?.date ? `Day ${day} - ${items[0].date}` : `Day ${day}`;
   container.appendChild(heading);
 
+  let inGraduateStudentSession = false;
+
   items.forEach(item => {
     const matchedSpeaker = getSpeakerRecord(item.speaker);
     const title = matchedSpeaker?.talkTitle || item.title || '';
@@ -169,19 +171,32 @@ function renderScheduleDay(day) {
     const row = document.createElement('div');
     const type = String(item.type || '').toLowerCase();
     const normalizedTitle = String(title).toLowerCase();
+    const isSeparator = !item.time;
+    const speakerCategory = String(matchedSpeaker?.categoryRaw || matchedSpeaker?.category || '').toLowerCase();
+    const isDistinguishedKeynoteTalk = !isSeparator && type === 'keynote' && speakerCategory === 'diskeynote';
+
+    if (isSeparator) {
+      inGraduateStudentSession = normalizedTitle.includes('graduate student');
+    }
+
     const rowClasses = [
       'talk',
       type === 'plenary' ? 'plenary' : '',
       type === 'keynote' ? 'keynote' : '',
+      isDistinguishedKeynoteTalk ? 'distinguished-keynote-talk' : '',
       type.includes('break') ? 'break' : '',
       type.includes('panel') ? 'panel' : '',
-      !item.time ? 'chairman-row' : ''
+      isSeparator ? 'chairman-row' : ''
     ];
 
-    if (!item.time) {
+    if (isSeparator) {
       rowClasses.push('separator-row');
       if (normalizedTitle.includes('keynote')) rowClasses.push('separator-keynote');
       else if (normalizedTitle.includes('invited')) rowClasses.push('separator-invited');
+    }
+
+    if (!isSeparator && inGraduateStudentSession && type !== 'break') {
+      rowClasses.push('student-talk');
     }
 
     if (normalizedTitle.includes('coffee break')) rowClasses.push('separator-coffee');
