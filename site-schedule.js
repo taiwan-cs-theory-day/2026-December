@@ -166,7 +166,9 @@ function renderScheduleDay(day) {
 
   items.forEach(item => {
     const matchedSpeaker = getSpeakerRecord(item.speaker);
-    const title = matchedSpeaker?.talkTitle || item.title || '';
+    // Rows without a time are session chair rows: always show the session name,
+    // even when the chair is also a speaker with their own talk title.
+    const title = (item.time ? matchedSpeaker?.talkTitle : '') || item.title || '';
     const time = item.time || '';
     const row = document.createElement('div');
     const type = String(item.type || '').toLowerCase();

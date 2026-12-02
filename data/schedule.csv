@@ -1,16 +1,16 @@
 day,date,time,type,title,speaker,chairman
-,,,,"Invited Talk Session I (ZyXEL Auditorium)","Hao-Tsung Yang (Department of CSIE, National Central University)"
+,,,,"Invited Talk Session I (ZyXEL Lecture Hall)","Hao-Tsung Yang (Department of CSIE, National Central University)"
 1,12/7,14:00 – 15:00,plenary,Scheduling Unwanted Tasks with Locality by Routing,Alison Hsiang-Hsuan Liu [Dec 7] (Utrecht University)
 1,12/7,15:00 – 15:30,break,Coffee Break,
-,,,,"Graduate Student Session (ZyXEL Auditorium)","Han-Ping Tseng (Institute of Information Management, NYCU)"
+,,,,"Graduate Student Session (ZyXEL Lecture Hall)","Han-Ping Tseng (Institute of Information Management, NYCU)"
 1,12/7,15:30 – 16:10,plenary,On the FirstFit Algorithm for Online Unit-Interval Coloring,B.H.A.F. Bob Krekelberg (Utrecht University)
 1,12/7,16:10 – 16:30,plenary,Minimum Sum of Radii on Trees and Bounded-Treewidth Graphs,"Yi-Hsun Chiu (Institute of Computer Science and Engineering, NYCU)"
 1,12/7,16:30 – 16:50,plenary,TBA,"Chun-Chi Chien (Institute of Data Science and Engineering, NYCU)"
 1,12/7,16:50 – 17:10,plenary,"Joint Model Placement, Migration, and Inference Scheduling in LEO Satellite Networks","Jin-Yu Lin (Institute of Computer Science and Engineering, NYCU)"
 2,12/8,10:00 – 10:10,break,Opening,
-,,,,"Distinguished Keynote Lecture (ZyXEL Auditorium)","Mong-Jen Kao (Department of Computer Science, NYCU)"
+,,,,"Distinguished Keynote Lecture (ZyXEL Lecture Hall)","Mong-Jen Kao (Department of Computer Science, NYCU)"
 2,12/8,10:10 – 11:10,keynote,Compact oracles for reachability and approximate distances in planar digraphs,Mikkel Thorup (University of Copenhagen)
-,,,, Keynote Lecture I (ZyXEL Auditorium),"Wing-Kai Hon (Department of Computer Science, National Tsing-Hua University)"
+,,,, Keynote Lecture I (ZyXEL Lecture Hall),"Wing-Kai Hon (Department of Computer Science, National Tsing-Hua University)"
 2,12/8,11:10 – 12:10,keynote,Self-Stabilizing Leader Election in Population Protocols,Ho-Lin Chen (National Taiwan University)
 2,12/8,12:10 – 13:30,break,Lunch,
 ,,,, Invited Talk Session II (EDB27),"Po-An Chen (Institute of Information Management, NYCU)"
@@ -35,7 +35,7 @@ day,date,time,type,title,speaker,chairman
 ,,,, Invited Talk Session VI (International Conference Hall),"Chuang-Chieh Lin (Department of Computer Science and Engineering, Natinoal Ocean University)"
 3,12/9,15:30 – 16:20,plenary,A Constructive FPT Algorithm for Integer Cone Optimization with Convex Costs,Felix Ohnesorge (Kiel University)
 3,12/9,16:20 – 17:10,plenary,The maximum size of binary three-distance codes,Wei-Hsuan Yu (National Central University)
-,,,, Invited Talk Session VII (ZyXEL Auditorium),"Ching-Yi Lai (Institute of Communication Engineering, NYCU)"
+,,,, Invited Talk Session VII (EDB27),"Ching-Yi Lai (Institute of Communication Engineering, NYCU)"
 4,12/10,10:20 – 11:10,plenary,TBA,Yu-Fang Chen (Academia Sinica)
 4,12/10,11:10 – 12:00,plenary,Beyond Gomory–Hu: Maximum Information about All-Pairs Minimum Cuts in $O(n)$ Space,Koustav Bhanja (Weizmann Institute of Science)
 4,12/10,12:00 – 13:30,break,Lunch,

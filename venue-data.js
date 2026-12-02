@@ -12,7 +12,7 @@ window.venuePageData = {
     },
     {
       marker: 'B',
-      name: 'ZyXEL Auditorium (合勤講堂)',
+      name: 'ZyXEL Lecture Hall (合勤講堂)',
       building: 'Engineering Building 4 (工程四館)',
       room: 'EDB13 · Basement level (B1)'
     },

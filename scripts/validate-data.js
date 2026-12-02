@@ -11,7 +11,7 @@ const requiredContentKeys = [
   'localOrganizers',
   'specialThanks'
 ];
-const validSpeakerCategories = new Set(['keynote', 'diskeynote', 'plenaryak','plenarylz', 'others', 'panel']);
+const validSpeakerCategories = new Set(['keynote', 'diskeynote', 'plenaryak','light', 'plenarylz', 'others', 'panel']);
 
 function parseCSV(text) {
   const rows = [];
