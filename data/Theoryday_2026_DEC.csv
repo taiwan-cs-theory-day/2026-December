@@ -52,7 +52,7 @@ Coauthors: The first result is joint work with Yotam Kenneth-Mordoch and Asaf Pe
 ##
 ## Li-Hsuan Chen
 ##
-Li-Hsuan Chen,plenaryAK,images/speakers/LiHsuan.jpg,National Chung-Cheng University,Assistant Professor,,,,,,
+Li-Hsuan Chen,plenaryAK,images/speakers/LiHsuan.jpg,National Chung-Cheng University,Assistant Professor,,,"Graph Algorithms, Approximation Algorithms, Fixed-parameter Algorithms","Min–Max Tree and Cycle Covers in Sharpened Metrics","How much can a stronger triangle inequality improve our ability to divide a network among k crews? We study two ways to cover all vertices of a complete weighted graph using at most k trees or simple cycles, allowing the members to overlap and minimizing the weight of the heaviest member. In a sharpened metric, the direct edge costs at most β times any two-edge detour. This bounds the spread of edge weights and gives approximation factors that approach one as β approaches one half. I will show how splitting a minimum spanning tree or a single global tour gives a factor strictly below three under explicit conditions on β and the number of vertices per crew. Finally, two weightings of the same three-dimensional matching gadget show that, for every fixed rational β with ½ < β ≤ 1, neither problem admits a polynomial-time approximation factor below β + ½ unless P = NP.",
 
 
 ##
