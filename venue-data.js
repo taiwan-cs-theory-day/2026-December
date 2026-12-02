@@ -6,19 +6,19 @@ window.venuePageData = {
   venues: [
     {
       marker: 'A',
-      name: '次軒廳',
+      name: 'International Conference Hall (次軒廳)',
       building: 'Science Building 3 (科學三館)',
       room: 'Basement level (B1)'
     },
     {
       marker: 'B',
-      name: '合勤講堂',
+      name: 'ZyXEL Auditorium (合勤講堂)',
       building: 'Engineering Building 4 (工程四館)',
       room: 'EDB13 · Basement level (B1)'
     },
     {
       marker: 'C',
-      name: '工程四館 EDB27 教室',
+      name: 'EDB27 (工程四館 EDB27 教室)',
       building: 'Engineering Building 4 (工程四館)',
       room: 'EDB27 · Basement level (B1)'
     }
