@@ -1,5 +1,6 @@
 let scheduleRows = [];
 let scheduleSpeakers = [];
+let scheduleDayLocations = [];
 let scheduleInitPromise;
 
 function escapeScheduleText(value) {
@@ -114,6 +115,33 @@ function bindSpeakerLinks(container) {
   });
 }
 
+function renderDayLocationsSummary() {
+  const container = document.getElementById('day-location-summary');
+  if (!container) return;
+  container.replaceChildren();
+
+  const entries = scheduleDayLocations
+    .filter(row => String(row.day || '').trim() && String(row.location || '').trim())
+    .sort((first, second) => Number(first.day) - Number(second.day));
+
+  if (!entries.length) return;
+
+  const heading = document.createElement('p');
+  heading.className = 'day-location-summary-title';
+  heading.textContent = 'Location by Day';
+  container.appendChild(heading);
+
+  const list = document.createElement('ul');
+  list.className = 'day-location-summary-list';
+  entries.forEach(entry => {
+    const item = document.createElement('li');
+    const dateSuffix = entry.date ? ` (${entry.date})` : '';
+    item.innerHTML = `<span class="day-location-label">Day ${escapeScheduleText(entry.day)}${escapeScheduleText(dateSuffix)}</span><span class="day-location-value">${escapeScheduleText(entry.location)}</span>`;
+    list.appendChild(item);
+  });
+  container.appendChild(list);
+}
+
 function renderScheduleDay(day) {
   const container = document.getElementById('schedule-day');
   if (!container) return;
@@ -134,6 +162,8 @@ function renderScheduleDay(day) {
   heading.textContent = items[0]?.date ? `Day ${day} - ${items[0].date}` : `Day ${day}`;
   container.appendChild(heading);
 
+  let inGraduateStudentSession = false;
+
   items.forEach(item => {
     const matchedSpeaker = getSpeakerRecord(item.speaker);
     const title = matchedSpeaker?.talkTitle || item.title || '';
@@ -141,19 +171,32 @@ function renderScheduleDay(day) {
     const row = document.createElement('div');
     const type = String(item.type || '').toLowerCase();
     const normalizedTitle = String(title).toLowerCase();
+    const isSeparator = !item.time;
+    const speakerCategory = String(matchedSpeaker?.categoryRaw || matchedSpeaker?.category || '').toLowerCase();
+    const isDistinguishedKeynoteTalk = !isSeparator && type === 'keynote' && speakerCategory === 'diskeynote';
+
+    if (isSeparator) {
+      inGraduateStudentSession = normalizedTitle.includes('graduate student');
+    }
+
     const rowClasses = [
       'talk',
       type === 'plenary' ? 'plenary' : '',
       type === 'keynote' ? 'keynote' : '',
+      isDistinguishedKeynoteTalk ? 'distinguished-keynote-talk' : '',
       type.includes('break') ? 'break' : '',
       type.includes('panel') ? 'panel' : '',
-      !item.time ? 'chairman-row' : ''
+      isSeparator ? 'chairman-row' : ''
     ];
 
-    if (!item.time) {
+    if (isSeparator) {
       rowClasses.push('separator-row');
       if (normalizedTitle.includes('keynote')) rowClasses.push('separator-keynote');
       else if (normalizedTitle.includes('invited')) rowClasses.push('separator-invited');
+    }
+
+    if (!isSeparator && inGraduateStudentSession && type !== 'break') {
+      rowClasses.push('student-talk');
     }
 
     if (normalizedTitle.includes('coffee break')) rowClasses.push('separator-coffee');
@@ -176,9 +219,11 @@ async function initSchedule() {
   if (!scheduleInitPromise) {
     scheduleInitPromise = Promise.all([
       window.siteData.loadCSV('data/schedule.csv'),
-      window.siteData.loadSpeakers()
-    ]).then(([rows, speakers]) => {
+      window.siteData.loadSpeakers(),
+      window.siteData.loadCSV('data/day-locations.csv').catch(() => [])
+    ]).then(([rows, speakers, dayLocations]) => {
       scheduleSpeakers = speakers;
+      scheduleDayLocations = dayLocations;
       let lastDay = '';
       let lastDate = '';
       rows.forEach((row, index) => {
@@ -204,6 +249,7 @@ async function initSchedule() {
     });
   }
   await scheduleInitPromise;
+  renderDayLocationsSummary();
 
   const days = [...new Set(scheduleRows.map(row => row.day).filter(Boolean))].sort((a, b) => Number(a) - Number(b));
   const activeDay = tabs.querySelector('.day-tab.active')?.dataset.day || days[0];

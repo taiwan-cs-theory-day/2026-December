@@ -24,13 +24,42 @@ async function initSiteContent() {
 
   const eventInfo = document.getElementById('event-information');
   if (eventInfo) {
-    eventInfo.replaceChildren(...content.eventInformation.map(entry => {
+    const infoLines = content.eventInformation.map(entry => {
       const line = document.createElement('p');
       const label = document.createElement('strong');
       label.textContent = `${entry.label}: `;
       line.append(label, document.createTextNode(entry.value));
       return line;
-    }));
+    });
+
+    let dayLocations = [];
+    try {
+      dayLocations = await window.siteData.loadCSV('data/day-locations.csv');
+    } catch (error) {
+      dayLocations = [];
+    }
+
+    if (dayLocations.length > 0) {
+      const locationHeader = document.createElement('p');
+      const label = document.createElement('strong');
+      label.textContent = 'Location by Day: ';
+      locationHeader.append(label, document.createTextNode(''));
+      infoLines.push(locationHeader);
+
+      dayLocations
+        .filter(row => String(row.day || '').trim() && String(row.location || '').trim())
+        .sort((first, second) => Number(first.day) - Number(second.day))
+        .forEach(row => {
+          const line = document.createElement('p');
+          const dateSuffix = row.date ? ` (${row.date})` : '';
+          const dayLabel = document.createElement('strong');
+          dayLabel.textContent = `Day ${row.day}${dateSuffix}: `;
+          line.append(dayLabel, document.createTextNode(row.location));
+          infoLines.push(line);
+        });
+    }
+
+    eventInfo.replaceChildren(...infoLines);
   }
 
   fillList('local-organizers', content.localOrganizers);

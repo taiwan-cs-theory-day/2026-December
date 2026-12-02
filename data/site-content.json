@@ -6,7 +6,7 @@
   ],
   "eventInformation": [
     { "label": "Date", "value": "December 7-10, 2026" },
-    { "label": "Location", "value": "Engineering Building III & IV, Hsinchu Chiaotung Campus, NYCU" }
+    { "label": "Locations", "value": "Engineering Building IV and Science Building III, National Yang-Ming Chiao-Tung University, Hsinchu Campus." }
   ],
   "speakerCategories": [
     { "key": "diskeynote", "label": "Distinguished Keynote" },
